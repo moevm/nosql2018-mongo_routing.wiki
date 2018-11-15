@@ -97,28 +97,17 @@ Size = (88000000000 + 36000000000 + 1000000000)/(8000000000) = 15,625 ГБ
 
 # Запросы к бд:
 
-db.node.find(
-
-   {
-
-     location:
-
-       { $near:
-
-          {
-
-            $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },
-
-            $minDistance: 1000,
-
-            $maxDistance: 5000
-
-          }
-
-       }
-
-   }
-
+db.node.find(  
+   {  
+     location:  
+       { $near:  
+          {  
+            $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },  
+            $minDistance: 1000,  
+            $maxDistance: 5000  
+          }  
+       }  
+   }  
 )
 
 db.way.find({nodes: [1]})
