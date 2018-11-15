@@ -110,8 +110,8 @@ db.node.find(
        }  
    }  
 )
-```
 
 db.way.find({nodes: [1]})
 
 db.relation.find({member:{ref: 1}})
+```
