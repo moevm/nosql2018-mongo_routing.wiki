@@ -1,7 +1,7 @@
 # Нереляционная модель данных (MongoDB)
 
 ## Графическое представление модели данных
-<img src="https://psv4.userapi.com/c848124/u144636769/docs/d3/4e08f554c8b2/mongodb.png"/>
+![](https://github.com/moevm/nosql2018-mongo_routing/blob/master/images/mongodb.png?raw=true)
 
 ## Описание назначений коллекций, типов данных и сущностей
 4 коллекции:
