@@ -1,7 +1,7 @@
 # Нереляционная модель данных (MongoDB)
 
 ## Графическое представление модели данных
-![](https://github.com/moevm/nosql2018-mongo_routing/blob/master/images/mongodb.png?raw=true)
+![](https://github.com/moevm/nosql2018-mongo_routing/blob/master/images/mongodb%20(1).png)
 
 ## Описание назначений коллекций, типов данных и сущностей
 Way - хранит данные о путях.
