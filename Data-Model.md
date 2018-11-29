@@ -79,7 +79,9 @@ Size = (100*88 + 12 + 100*(88 + 88*100) + 100*100) * n
 ```java
 '{ "insert" : "nodes", "ordered" : true, "$db" : "test", "documents" : [{ "_id" : 242978990, "geometry" : { "type" : "Point", "coordinates" : [53.8071477, 30.9732332] }, "tags" : [{ "addr:country" : "BY" }, { "addr:district" : "Чаусский район" }, { "addr:region" : "Могилёвская область" }, { "int_name" : "Čavusy" }, { "name" : "Чаусы" }, { "name:be" : "Чавусы" }, { "name:be-tarask" : "Чавусы" }, { "name:de" : "Tschawussy" }, { "name:en" : "Chavusy" }, { "name:fr" : "Tchavoussy" }, { "name:lt" : "Čavusai" }, { "name:pl" : "Czausy" }, { "name:prefix" : "город" }, { "name:ru" : "Чаусы" }, { "name:uk" : "Чауси" }, { "place" : "town" }, { "population" : "10505" }, { "population:date" : "2018-01-01" }, { "source:population" : "Белстат" }, { "wikidata" : "Q955113" }, { "wikipedia" : "ru:Чаусы" }, { "wikipedia:de" : "Tschawussy" }, { "wikipedia:en" : "Chavusy" }, { "wikipedia:fr" : "Tchavoussy" }, { "wikipedia:pl" : "Czausy" }] }] }
 ```
-
+```java
+'{ "insert" : "ways", "ordered" : true, "$db" : "test", "documents" : [{ "_id" : 205321810, "tags" : [{ "addr:housenumber" : "8" }, { "addr:street" : "2-й Строительный переулок" }, { "building" : "yes" }, { "building:levels" : "1" }], "points" : [{ "_id" : 2152973027, "geometry" : { "type" : "Point", "coordinates" : [53.8118113, 30.9579473] } }, { "_id" : 2152973030, "geometry" : { "type" : "Point", "coordinates" : [53.8118708, 30.9580087] } }, { "_id" : 2152973026, "geometry" : { "type" : "Point", "coordinates" : [53.8117938, 30.9582221] } }, { "_id" : 2152973024, "geometry" : { "type" : "Point", "coordinates" : [53.8117344, 30.9581606] } }, { "_id" : 2152973027, "geometry" : { "type" : "Point", "coordinates" : [53.8118113, 30.9579473] } }] }] }'
+```
 ```java
 db.node.find(  
    {  
