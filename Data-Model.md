@@ -77,6 +77,9 @@ Size = (100*88 + 12 + 100*(88 + 88*100) + 100*100) * n
 # Запросы к бд:
 
 ```java
+'{ "insert" : "nodes", "ordered" : true, "$db" : "test", "documents" : [{ "_id" : 242978990, "geometry" : { "type" : "Point", "coordinates" : [53.8071477, 30.9732332] }, "tags" : [{ "addr:country" : "BY" }, { "addr:district" : "Чаусский район" }, { "addr:region" : "Могилёвская область" }, { "int_name" : "Čavusy" }, { "name" : "Чаусы" }, { "name:be" : "Чавусы" }, { "name:be-tarask" : "Чавусы" }, { "name:de" : "Tschawussy" }, { "name:en" : "Chavusy" }, { "name:fr" : "Tchavoussy" }, { "name:lt" : "Čavusai" }, { "name:pl" : "Czausy" }, { "name:prefix" : "город" }, { "name:ru" : "Чаусы" }, { "name:uk" : "Чауси" }, { "place" : "town" }, { "population" : "10505" }, { "population:date" : "2018-01-01" }, { "source:population" : "Белстат" }, { "wikidata" : "Q955113" }, { "wikipedia" : "ru:Чаусы" }, { "wikipedia:de" : "Tschawussy" }, { "wikipedia:en" : "Chavusy" }, { "wikipedia:fr" : "Tchavoussy" }, { "wikipedia:pl" : "Czausy" }] }] }
+
+
 db.node.find(  
    {  
      location:  
@@ -90,7 +93,18 @@ db.node.find(
    }  
 )
 
-db.way.find({nodes: [1]})
+db.way.find(  
+   {  
+     nodes.location:  
+       { $near:  
+          {  
+            $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },  
+            $minDistance: 1000,  
+            $maxDistance: 5000  
+          }  
+       }  
+   }  
+)
 
 db.relation.find({member:{ref: 1}})
 ```
